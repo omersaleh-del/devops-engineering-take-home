@@ -1,0 +1,20 @@
+# Ignore Terraform local directories and providers
+**/.terraform/
+!**/.terraform.lock.hcl  # Keep the lock file tracked
+
+# Terraform state files
+terraform.tfstate
+*.tfstate.backup
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Local environment files
+.env
+*.zip
+
+# OS and editor junk
+.DS_Store
+.idea/
+.vscode/

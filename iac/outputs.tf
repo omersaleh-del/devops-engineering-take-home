@@ -1,0 +1,1 @@
+output "api_url" { value = module.lambda_api.api_url }
